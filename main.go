@@ -21,7 +21,12 @@ type IntentUrlResponseData struct {
 func main() {
 	// Hello!
 	http.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
-		fmt.Fprintf(w, "Hello! I am twitter intent api!")
+		fmt.Fprintf(w, "Hello! I am twitter intent api!\nPlease refer to /docs to access the documentation.")
+	})
+
+	// ドキュメント
+	http.HandleFunc("/docs", func(w http.ResponseWriter, r *http.Request) {
+		http.Redirect(w, r, "https://github.com/NukoServer-Dev/TwitterIntentAPI", 302)
 	})
 
 	// Pong!
