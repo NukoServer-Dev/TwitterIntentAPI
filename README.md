@@ -1,0 +1,2 @@
+# TwitterIntentAPI
+TwitterのIntentURLを生成するAPI
